@@ -28,8 +28,8 @@ final class QrReader {
 	 */
 	public static function read( string $svg ): string {
 		// As the page prints it: through wp_kses(), which writes attributes' names in lower case
-		// (HTML's parser gives SVG's viewBox its case back) and "/>" as " />".
-		if ( 1 !== preg_match( '/viewBox="0 0 (\d+) \1"/i', $svg, $size ) || 1 !== preg_match( '/<path fill="#000" d="([^"]*)"\s*\/>/', $svg, $path ) ) {
+		// (HTML's parser gives SVG's viewBox its case back) and, since WordPress 7.2, sorts them.
+		if ( 1 !== preg_match( '/viewBox="0 0 (\d+) \1"/i', $svg, $size ) || 1 !== preg_match( '/<path(?=[^>]* fill="#000")[^>]* d="([^"]*)"/', $svg, $path ) ) {
 			throw new \UnexpectedValueException( 'Not a QR code of the plugin' );
 		}
 		$pixels = (int) $size[1] * self::SCALE;

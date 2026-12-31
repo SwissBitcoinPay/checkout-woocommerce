@@ -14,7 +14,7 @@ define( 'WC_VERSION', '11.3.0' );
 
 // tests/bootstrap-unit.php, tests/Integration/bootstrap.php.
 define( 'SATTLEME_TESTS_PLUGIN_DIR', dirname( __DIR__, 2 ) );
-define( 'SATTLEME_TESTS_ENV', dirname( __DIR__, 2 ) . '/build/test-env/wp-7.1.5-wc-11.3.0' );
+define( 'SATTLEME_TESTS_ENV', dirname( __DIR__, 2 ) . '/build/test-env/wp-7.2-wc-11.3.0' );
 define( 'SATTLEME_TESTS_HPOS', true );
 
 // The test library's wp-tests-config.php (tools/tests/wordpress.sh).

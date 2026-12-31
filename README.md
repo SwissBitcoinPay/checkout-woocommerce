@@ -47,9 +47,9 @@ page offers a button to check the payment.
 ## Requirements
 
 - WordPress **7.0** or later and WooCommerce **11.1** or later: the current WordPress release and
-  the one before it (WooCommerce 11.3 requires WordPress 7.0), and WooCommerce's three latest
-  feature releases. The tests run against WordPress 7.0.9 and 7.1.5 and WooCommerce 11.1.2 and
-  11.3.0 (the oldest and the latest supported), orders in WooCommerce's order tables (HPOS) and
+  the two before it (WooCommerce 11.3 requires WordPress 7.0), and WooCommerce's three latest
+  feature releases. The tests run against WordPress 7.0.9, 7.1.5 and 7.2 and WooCommerce 11.1.2
+  and 11.3.0 (the oldest and the latest supported), orders in WooCommerce's order tables (HPOS) and
   as posts.
 - PHP **8.2** to **8.5**, **64-bit**, with the extensions `bcmath`, `hash`, `iconv`, `json`,
   `openssl` (with the secp256k1 curve and the ChaCha20 cipher) and `pcre`, as the SDK and the QR
@@ -456,7 +456,7 @@ bash tools/build.sh          # the ZIP: build/sattleme-for-woocommerce-<version>
   MariaDB database:
 
   ```shell
-  sh tools/tests/wordpress.sh 7.1.5 11.3.0       # WordPress, its test library, WooCommerce (pinned)
+  sh tools/tests/wordpress.sh 7.2 11.3.0         # WordPress, its test library, WooCommerce (pinned)
   socket="$(sh tools/tests/mariadb.sh start)"   # MariaDB, without root: its socket
   export WP_TESTS_DB_HOST="localhost:$socket"
   vendor/bin/phpunit -c phpunit-integration.xml.dist                    # orders in HPOS tables
@@ -470,7 +470,7 @@ bash tools/build.sh          # the ZIP: build/sattleme-for-woocommerce-<version>
   the settings, places orders through the Checkout block's API and the classic checkout, opens the
   payment page and sees the orders paid (the SDK replaced by a fake through a test-only must-use
   plugin and the testing constant), then runs WordPress.org's Plugin Check:
-  `bash tools/e2e/run.sh 7.1.5 11.3.0` on PHP's built-in web server, without Docker, and
+  `bash tools/e2e/run.sh 7.2 11.3.0` on PHP's built-in web server, without Docker, and
   `bash tools/e2e/docker.sh <WordPress image@digest> 11.3.0` on WordPress's official Docker image.
 - **The pinned SDK.** The plugin embeds the SDK at one commit of
   [checkout-php](https://github.com/sattleme/checkout-php): `sdk/` holds the files of its package

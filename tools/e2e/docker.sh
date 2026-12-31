@@ -6,7 +6,7 @@
 # wp-config.php opens (WORDPRESS_CONFIG_EXTRA). Needs Docker, as GitHub's hosted runners have it.
 #
 # Usage: bash tools/e2e/docker.sh <WordPress's image> <WooCommerce>
-#   e.g. bash tools/e2e/docker.sh wordpress:7.1.5-php8.5-apache@sha256:… 11.3.0
+#   e.g. bash tools/e2e/docker.sh wordpress:7.2.0-php8.5-apache@sha256:… 11.3.0
 #
 # Needs the plugin's archive (bash tools/build.sh), Docker, and a PHP with curl on the host (PHP=…,
 # else php) for the scenario. The site answers on 127.0.0.1:$E2E_PORT (default 8891).

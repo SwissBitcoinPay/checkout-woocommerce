@@ -128,8 +128,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # Each PHP version the plugin supports (8.2 or later, as the SDK), and the oldest and the
-        # latest WordPress (7.0, 7.1) and WooCommerce (11.1, 11.3) it supports, each twice.
+        # Each PHP version the plugin supports (8.2 or later, as the SDK), each WordPress (7.0, 7.1,
+        # 7.2), and the oldest and the latest WooCommerce (11.1, 11.3), each WordPress with both.
         include:
           - php: 8.2.32
             sha256: 866532d2b463ff256d063432d529e966cc53e4a039109ccbfc4ee4dc51d649f1
@@ -146,6 +146,14 @@ jobs:
           - php: 8.5.8
             sha256: bfaa12e0f6f5788259bc20d0d3f08e1e851bce7f05d43e38fb77041e12a32663
             wordpress: 7.1.5
+            woocommerce: 11.3.0
+          - php: 8.3.32
+            sha256: 7928396c17aabcd5bb074fe82e07b4cb693c6d04360a4415799a143a9f9686c6
+            wordpress: "7.2"
+            woocommerce: 11.1.2
+          - php: 8.5.8
+            sha256: bfaa12e0f6f5788259bc20d0d3f08e1e851bce7f05d43e38fb77041e12a32663
+            wordpress: "7.2"
             woocommerce: 11.3.0
     env:
       PHP_VERSION: ${{ matrix.php }}
@@ -220,6 +228,10 @@ jobs:
             sha256: bfaa12e0f6f5788259bc20d0d3f08e1e851bce7f05d43e38fb77041e12a32663
             wordpress: 7.1.5
             woocommerce: 11.3.0
+          - php: 8.5.8
+            sha256: bfaa12e0f6f5788259bc20d0d3f08e1e851bce7f05d43e38fb77041e12a32663
+            wordpress: "7.2"
+            woocommerce: 11.3.0
     env:
       PHP_VERSION: ${{ matrix.php }}
       PHP_SHA256: ${{ matrix.sha256 }}
@@ -266,6 +278,12 @@ jobs:
             woocommerce: 11.1.2
           - image-name: wordpress:7.1.5-php8.5-apache
             image: wordpress:7.1.5-php8.5-apache@sha256:88df223310e376822b4ea5e93378266edf4fefee22ac93fd67a112567b6fba07
+            woocommerce: 11.3.0
+          - image-name: wordpress:7.2.0-php8.2-apache
+            image: wordpress:7.2.0-php8.2-apache@sha256:ba9655c8b17ef2ea9e17ba2bd54a7545739e6c5f2b33fb7d79ce4776daaec931
+            woocommerce: 11.1.2
+          - image-name: wordpress:7.2.0-php8.5-apache
+            image: wordpress:7.2.0-php8.5-apache@sha256:3c32072a5633d6bb7ecaa3ed81f55c340c591523ea72622e53a1c8ab9b4f0f07
             woocommerce: 11.3.0
     env:
       # The PHP of the runner's side of the test (its HTTP client); the site's is the image's.

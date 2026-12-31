@@ -171,7 +171,7 @@ final class Plugin {
 	 *
 	 * The translations WordPress.org's language packs install come first: WordPress looks for
 	 * them before the plugin's own languages/ folder, which load_plugin_textdomain() only adds as
-	 * the fallback (WP_Textdomain_Registry, in WordPress 7.0 and 7.1). Plugin Check warns about it
+	 * the fallback (WP_Textdomain_Registry, in WordPress 7.0 to 7.2). Plugin Check warns about it
 	 * for a plugin of the directory; without it, the bundled translations would stay unused until
 	 * each language has its pack.
 	 */

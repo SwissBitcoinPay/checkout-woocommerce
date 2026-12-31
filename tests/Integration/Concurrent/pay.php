@@ -29,7 +29,7 @@ $sattleme_order_id = (int) $argv[1];
 $sattleme_calls    = $argv[2];
 $sattleme_root     = dirname( __DIR__, 3 );
 $sattleme_env      = getenv( 'SATTLEME_TEST_ENV' );
-$sattleme_env      = is_string( $sattleme_env ) && '' !== $sattleme_env ? rtrim( $sattleme_env, '/' ) : $sattleme_root . '/build/test-env/wp-7.1.5-wc-11.3.0';
+$sattleme_env      = is_string( $sattleme_env ) && '' !== $sattleme_env ? rtrim( $sattleme_env, '/' ) : $sattleme_root . '/build/test-env/wp-7.2-wc-11.3.0';
 
 require $sattleme_root . '/vendor/autoload.php';
 require $sattleme_env . '/wp-tests-config.php';
