@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "aee49cb909116493c4c3d0103a43e70e",
+    "content-hash": "0227ea2ebd327ccccf4b21c317e8d1b9",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -765,16 +765,16 @@
         },
         {
             "name": "php-stubs/woocommerce-stubs",
-            "version": "v11.3.0",
+            "version": "v11.3.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-stubs/woocommerce-stubs.git",
-                "reference": "a897f9ad0552482e9d50d3937daab20dfb97265c"
+                "reference": "80c661dc71012c7d82ebcb8098a11ef4b0f01bf3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-stubs/woocommerce-stubs/zipball/a897f9ad0552482e9d50d3937daab20dfb97265c",
-                "reference": "a897f9ad0552482e9d50d3937daab20dfb97265c",
+                "url": "https://api.github.com/repos/php-stubs/woocommerce-stubs/zipball/80c661dc71012c7d82ebcb8098a11ef4b0f01bf3",
+                "reference": "80c661dc71012c7d82ebcb8098a11ef4b0f01bf3",
                 "shasum": ""
             },
             "require": {
@@ -803,22 +803,22 @@
             ],
             "support": {
                 "issues": "https://github.com/php-stubs/woocommerce-stubs/issues",
-                "source": "https://github.com/php-stubs/woocommerce-stubs/tree/v11.3.0"
+                "source": "https://github.com/php-stubs/woocommerce-stubs/tree/v11.3.1"
             },
-            "time": "2026-11-12T00:45:07+00:00"
+            "time": "2026-11-19T22:34:55+00:00"
         },
         {
             "name": "php-stubs/wordpress-stubs",
-            "version": "v7.1.2",
+            "version": "v7.1.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-stubs/wordpress-stubs.git",
-                "reference": "6926c5156431a3ff909d43faa16a92a0bc0c2428"
+                "reference": "f1d0ac2584f434add83f976bc73f4d17a5267335"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-stubs/wordpress-stubs/zipball/6926c5156431a3ff909d43faa16a92a0bc0c2428",
-                "reference": "6926c5156431a3ff909d43faa16a92a0bc0c2428",
+                "url": "https://api.github.com/repos/php-stubs/wordpress-stubs/zipball/f1d0ac2584f434add83f976bc73f4d17a5267335",
+                "reference": "f1d0ac2584f434add83f976bc73f4d17a5267335",
                 "shasum": ""
             },
             "conflict": {
@@ -830,6 +830,7 @@
                 "php": "^7.4 || ^8.0",
                 "php-stubs/generator": "^0.9",
                 "phpdocumentor/reflection-docblock": "^6.0",
+                "phpstan/phpdoc-parser": "^2.3",
                 "phpstan/phpstan": "^2.2",
                 "phpunit/phpunit": "^9.5",
                 "symfony/polyfill-php80": "*",
@@ -855,22 +856,22 @@
             ],
             "support": {
                 "issues": "https://github.com/php-stubs/wordpress-stubs/issues",
-                "source": "https://github.com/php-stubs/wordpress-stubs/tree/v7.1.2"
+                "source": "https://github.com/php-stubs/wordpress-stubs/tree/v7.1.5"
             },
-            "time": "2026-10-06T06:59:21+00:00"
+            "time": "2026-11-28T15:20:11+00:00"
         },
         {
             "name": "php-stubs/wordpress-tests-stubs",
-            "version": "v7.1.0",
+            "version": "v7.1.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-stubs/wordpress-tests-stubs.git",
-                "reference": "a4e8d3865a64ee9dbcc5c697e02b221c9e0317b0"
+                "reference": "79cfb62b195fc1595abeffae39337e8d99b1870b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-stubs/wordpress-tests-stubs/zipball/a4e8d3865a64ee9dbcc5c697e02b221c9e0317b0",
-                "reference": "a4e8d3865a64ee9dbcc5c697e02b221c9e0317b0",
+                "url": "https://api.github.com/repos/php-stubs/wordpress-tests-stubs/zipball/79cfb62b195fc1595abeffae39337e8d99b1870b",
+                "reference": "79cfb62b195fc1595abeffae39337e8d99b1870b",
                 "shasum": ""
             },
             "require-dev": {
@@ -895,9 +896,9 @@
             ],
             "support": {
                 "issues": "https://github.com/php-stubs/wordpress-tests-stubs/issues",
-                "source": "https://github.com/php-stubs/wordpress-tests-stubs/tree/v7.1.0"
+                "source": "https://github.com/php-stubs/wordpress-tests-stubs/tree/v7.1.5"
             },
-            "time": "2026-08-20T07:25:45+00:00"
+            "time": "2026-11-20T11:10:25+00:00"
         },
         {
             "name": "phpcompatibility/php-compatibility",
@@ -1289,11 +1290,11 @@
         },
         {
             "name": "phpstan/phpstan",
-            "version": "2.3.6",
+            "version": "2.4.0",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpstan/zipball/00cedebb76cc82c1592414fa4f616cefdccda16f",
-                "reference": "00cedebb76cc82c1592414fa4f616cefdccda16f",
+                "url": "https://api.github.com/repos/phpstan/phpstan/zipball/ea68c21b4f16a6969196a8c663dcf58e7bae5504",
+                "reference": "ea68c21b4f16a6969196a8c663dcf58e7bae5504",
                 "shasum": ""
             },
             "require": {
@@ -1349,26 +1350,26 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-15T19:58:26+00:00"
+            "time": "2026-12-04T09:27:29+00:00"
         },
         {
             "name": "phpstan/phpstan-phpunit",
-            "version": "2.1.2",
+            "version": "2.1.9",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpstan/phpstan-phpunit.git",
-                "reference": "ffff35d4f96c4642d7f41a3515d90afa0f58be62"
+                "reference": "60d2a5239bf64f99ce2ad7893d8246c61d243c99"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpstan-phpunit/zipball/ffff35d4f96c4642d7f41a3515d90afa0f58be62",
-                "reference": "ffff35d4f96c4642d7f41a3515d90afa0f58be62",
+                "url": "https://api.github.com/repos/phpstan/phpstan-phpunit/zipball/60d2a5239bf64f99ce2ad7893d8246c61d243c99",
+                "reference": "60d2a5239bf64f99ce2ad7893d8246c61d243c99",
                 "shasum": ""
             },
             "require": {
                 "phar-io/version": "^3.2",
                 "php": "^7.4 || ^8.0",
-                "phpstan/phpstan": "^2.3.0"
+                "phpstan/phpstan": "^2.4.0"
             },
             "conflict": {
                 "phpunit/phpunit": "<7.0"
@@ -1405,22 +1406,22 @@
             ],
             "support": {
                 "issues": "https://github.com/phpstan/phpstan-phpunit/issues",
-                "source": "https://github.com/phpstan/phpstan-phpunit/tree/2.1.2"
+                "source": "https://github.com/phpstan/phpstan-phpunit/tree/2.1.9"
             },
-            "time": "2026-11-12T15:27:53+00:00"
+            "time": "2026-12-08T09:11:27+00:00"
         },
         {
             "name": "phpstan/phpstan-strict-rules",
-            "version": "2.1.1",
+            "version": "2.1.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpstan/phpstan-strict-rules.git",
-                "reference": "fe4a0afae773eedf178fab17ed9361c0061d2804"
+                "reference": "73e235a605ced921f27beae011501efc4130f04f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpstan-strict-rules/zipball/fe4a0afae773eedf178fab17ed9361c0061d2804",
-                "reference": "fe4a0afae773eedf178fab17ed9361c0061d2804",
+                "url": "https://api.github.com/repos/phpstan/phpstan-strict-rules/zipball/73e235a605ced921f27beae011501efc4130f04f",
+                "reference": "73e235a605ced921f27beae011501efc4130f04f",
                 "shasum": ""
             },
             "require": {
@@ -1457,9 +1458,9 @@
             ],
             "support": {
                 "issues": "https://github.com/phpstan/phpstan-strict-rules/issues",
-                "source": "https://github.com/phpstan/phpstan-strict-rules/tree/2.1.1"
+                "source": "https://github.com/phpstan/phpstan-strict-rules/tree/2.1.3"
             },
-            "time": "2026-11-02T08:16:15+00:00"
+            "time": "2026-12-03T16:54:08+00:00"
         },
         {
             "name": "phpunit/php-code-coverage",
@@ -2967,16 +2968,16 @@
         },
         {
             "name": "szepeviktor/phpstan-wordpress",
-            "version": "v2.0.4",
+            "version": "v2.0.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/szepeviktor/phpstan-wordpress.git",
-                "reference": "84577e2ea1e4c2a95537fe5ea2ac8e18f4ceab1a"
+                "reference": "44fe496f0e7cae2c11301ddab64077de420321ff"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/szepeviktor/phpstan-wordpress/zipball/84577e2ea1e4c2a95537fe5ea2ac8e18f4ceab1a",
-                "reference": "84577e2ea1e4c2a95537fe5ea2ac8e18f4ceab1a",
+                "url": "https://api.github.com/repos/szepeviktor/phpstan-wordpress/zipball/44fe496f0e7cae2c11301ddab64077de420321ff",
+                "reference": "44fe496f0e7cae2c11301ddab64077de420321ff",
                 "shasum": ""
             },
             "require": {
@@ -2992,7 +2993,7 @@
                 "phpstan/phpstan-strict-rules": "^2.0",
                 "phpunit/phpunit": "^9.0",
                 "szepeviktor/phpcs-psr-12-neutron-hybrid-ruleset": "^1.0",
-                "wp-coding-standards/wpcs": "3.1.0 as 2.3.0"
+                "wp-coding-standards/wpcs": "3.4.1 as 2.3.0"
             },
             "suggest": {
                 "swissspidy/phpstan-no-private": "Detect usage of internal core functions, classes and methods"
@@ -3024,9 +3025,9 @@
             ],
             "support": {
                 "issues": "https://github.com/szepeviktor/phpstan-wordpress/issues",
-                "source": "https://github.com/szepeviktor/phpstan-wordpress/tree/v2.0.4"
+                "source": "https://github.com/szepeviktor/phpstan-wordpress/tree/v2.0.5"
             },
-            "time": "2026-05-22T16:22:09+00:00"
+            "time": "2026-11-01T16:23:28+00:00"
         },
         {
             "name": "theseer/tokenizer",

@@ -34,7 +34,7 @@ final class PaymentPageTest extends TestCase {
 
 		$uri = (string) $invoice->payment_uri();
 		self::assertStringContainsString( '<h2 class="sattleme-payment__title">Pay with Bitcoin</h2>', $html );
-		self::assertStringContainsString( '<svg xmlns="http://www.w3.org/2000/svg"', $html );
+		self::assertMatchesRegularExpression( '#<svg[^>]* xmlns="http://www\.w3\.org/2000/svg"#', $html );
 		self::assertStringContainsString( 'aria-label="QR code of the Bitcoin payment"', $html );
 		self::assertSame( 2, substr_count( $html, 'href="' . esc_url( $uri, array( 'bitcoin', 'lightning' ) ) . '"' ), 'the code and the wallet button' );
 		self::assertStringContainsString( 'Open in my wallet', $html );
@@ -60,7 +60,7 @@ final class PaymentPageTest extends TestCase {
 		$html = $this->page( $this->reload( $order ) );
 
 		self::assertStringContainsString( '<span class="sattleme-payment__fiat">' . self::chf( '24.50' ) . '</span>', $html, 'what the invoice is paid for' );
-		self::assertStringContainsString( '>CHF</span>24.50</span>', str_replace( '&#067;&#072;&#070;', 'CHF', $html ) );
+		self::assertStringContainsString( '>CHF</span>24.50</span>', html_entity_decode( $html ) );
 		self::assertStringNotContainsString( '34.50', $html );
 	}
 
@@ -483,7 +483,8 @@ final class PaymentPageTest extends TestCase {
 		$html = (string) ob_get_clean();
 
 		self::assertSame( 1, preg_match( '#<a class="sattleme-payment__qr" [^>]*>\s*(.*?)\s*</a>#s', $html, $printed ) );
-		self::assertSame(
+		// As XML, the attributes in any order: WordPress 7.2's wp_kses() sorts them.
+		self::assertXmlStringEqualsXmlString(
 			'<svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 9 9" role="img" aria-label="Code" shape-rendering="crispEdges">'
 				. 'alert(2)<rect width="9" height="9" fill="#fff" />'
 				. '<path fill="#000" d="M4 4h1v1h-1z" /></svg>',

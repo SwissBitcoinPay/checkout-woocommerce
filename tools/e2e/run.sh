@@ -7,7 +7,7 @@
 # which only the testing constant of the site's wp-config.php opens. tools/e2e/docker.sh runs the
 # same on WordPress's official Docker image.
 #
-# Usage: bash tools/e2e/run.sh [<WordPress> <WooCommerce>]   (default: 7.1.5 11.3.0)
+# Usage: bash tools/e2e/run.sh [<WordPress> <WooCommerce>]   (default: 7.2 11.3.0)
 #
 # Needs the plugin's archive (bash tools/build.sh) and a PHP with mysqli, curl and zip (PHP=…,
 # else php). The database is tools/tests/mariadb.sh's; WordPress, WooCommerce, WP-CLI and Plugin
@@ -16,7 +16,7 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
-WP_VERSION="${1:-7.1.5}"
+WP_VERSION="${1:-7.2}"
 WC_VERSION="${2:-11.3.0}"
 PHP="${PHP:-php}"
 PORT="${E2E_PORT:-8890}"

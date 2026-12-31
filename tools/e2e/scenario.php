@@ -172,7 +172,8 @@ final class Sattleme_E2e_Scenario {
 		$html = $page['body'];
 		$this->ok( 'the payment page opens', 200 === $page['status'] && str_contains( $html, '<section id="sattleme-payment"' ) );
 		$this->ok( 'it is in the shop\'s theme', str_contains( $html, 'wp-site-blocks' ) || str_contains( $html, 'site-header' ) );
-		$this->ok( 'it shows the QR code, made on the server', 1 === preg_match( '/<svg xmlns="http:\/\/www\.w3\.org\/2000\/svg" viewBox="0 0 \d+ \d+" role="img"/i', $html ) );
+		// Its attributes in any order: WordPress 7.2's wp_kses() sorts them.
+		$this->ok( 'it shows the QR code, made on the server', 1 === preg_match( '#<svg(?=[^>]* xmlns="http://www\.w3\.org/2000/svg")(?=[^>]* viewBox="0 0 \d+ \d+")(?=[^>]* role="img")#i', $html ) );
 		$this->ok( 'it opens the wallet', str_contains( $html, 'href="bitcoin:bc1p5d7rjq7g6rdk2yhzks9smlaqtedr4dekq08ge8ztwac72sfr9rusxg3297?amount=0.00049' ) );
 		$this->ok( 'it shows the amount in sats and in francs', str_contains( $html, '49,000 sats' ) && str_contains( $html, '24.50' ) );
 		$this->ok( 'it is never stored by a browser or a proxy', str_contains( strtolower( $page['headers']['cache-control'] ?? '' ), 'no-store' ) );
@@ -210,7 +211,7 @@ final class Sattleme_E2e_Scenario {
 		$customer                = $this->browser();
 		[ $order_id, $redirect ] = $this->classic_order( $customer, 'Bob', 'bob@example.com' );
 		$page                    = $this->request( $customer, 'GET', $redirect );
-		$this->ok( 'its payment page shows the QR code', str_contains( $page['body'], '<svg xmlns="http://www.w3.org/2000/svg"' ) );
+		$this->ok( 'its payment page shows the QR code', 1 === preg_match( '#<svg[^>]* xmlns="http://www\.w3\.org/2000/svg"#', $page['body'] ) );
 
 		$this->wp( 'option update sattleme_e2e_status paid' );
 		$this->ok( 'its background checks are scheduled', $this->run_checks() > 0 );

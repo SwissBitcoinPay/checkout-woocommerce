@@ -6,7 +6,7 @@
  * the testing filter, which only the testing constant lets replace its parts.
  *
  * Environment:
- * - SATTLEME_TEST_ENV: the environment's directory (default: build/test-env/wp-7.1.5-wc-11.3.0);
+ * - SATTLEME_TEST_ENV: the environment's directory (default: build/test-env/wp-7.2-wc-11.3.0);
  * - SATTLEME_PLUGIN_DIR: the plugin under test (default: this repository; the built archive's
  *   files, extracted, to test what is shipped);
  * - SATTLEME_HPOS: "no" to store orders as posts (default: WooCommerce's order tables, HPOS);
@@ -19,7 +19,7 @@ use Sattleme\WooCommerce\Tests\Integration\Support\Fakes;
 
 $sattleme_root = dirname( __DIR__, 2 );
 $sattleme_env  = getenv( 'SATTLEME_TEST_ENV' );
-$sattleme_env  = is_string( $sattleme_env ) && '' !== $sattleme_env ? rtrim( $sattleme_env, '/' ) : $sattleme_root . '/build/test-env/wp-7.1.5-wc-11.3.0';
+$sattleme_env  = is_string( $sattleme_env ) && '' !== $sattleme_env ? rtrim( $sattleme_env, '/' ) : $sattleme_root . '/build/test-env/wp-7.2-wc-11.3.0';
 $sattleme_dir  = getenv( 'SATTLEME_PLUGIN_DIR' );
 $sattleme_dir  = realpath( is_string( $sattleme_dir ) && '' !== $sattleme_dir ? $sattleme_dir : $sattleme_root );
 if ( ! is_file( $sattleme_env . '/wp-tests-config.php' ) || false === $sattleme_dir ) {

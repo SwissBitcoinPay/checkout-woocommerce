@@ -6,8 +6,8 @@
 # the version's tag, by its commit.
 #
 # Usage: sh tools/tests/wordpress.sh <WordPress version> <WooCommerce version>
-#   Versions: WordPress 7.0.9 or 7.1.5, WooCommerce 11.1.2 or 11.3.0 (the oldest and the latest
-#   supported). Prints the directory.
+#   Versions: WordPress 7.0.9, 7.1.5 or 7.2, WooCommerce 11.1.2 or 11.3.0 (the oldest and the
+#   latest supported). Prints the directory.
 #
 # The database: tools/tests/mariadb.sh, or any MySQL or MariaDB server, named by the environment
 # when the tests run (WP_TESTS_DB_HOST, WP_TESTS_DB_NAME, WP_TESTS_DB_USER, WP_TESTS_DB_PASSWORD).
@@ -16,13 +16,14 @@ set -eu
 WP_VERSION="${1:-}"
 WC_VERSION="${2:-}"
 case "$WP_VERSION" in
+  7.2) WP_COMMIT=790d8bafc313b3d151e7bb8f0e87749a56c2038e ;;
   7.1.5) WP_COMMIT=984163c92ef66b6186538ecf01bacb97fc097541 ;;
   7.0.9) WP_COMMIT=940b56303257196f968f1465ff20293967e348f2 ;;
-  *) echo "Usage: sh tools/tests/wordpress.sh <7.0.9|7.1.5> <11.1.2|11.3.0>" >&2; exit 2 ;;
+  *) echo "Usage: sh tools/tests/wordpress.sh <7.0.9|7.1.5|7.2> <11.1.2|11.3.0>" >&2; exit 2 ;;
 esac
 case "$WC_VERSION" in
   11.3.0 | 11.1.2) ;;
-  *) echo "Usage: sh tools/tests/wordpress.sh <7.0.9|7.1.5> <11.1.2|11.3.0>" >&2; exit 2 ;;
+  *) echo "Usage: sh tools/tests/wordpress.sh <7.0.9|7.1.5|7.2> <11.1.2|11.3.0>" >&2; exit 2 ;;
 esac
 
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
