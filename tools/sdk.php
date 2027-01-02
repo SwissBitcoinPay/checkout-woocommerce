@@ -1,7 +1,7 @@
 <?php
 /**
  * The pinned copy of the PHP SDK (sattleme/checkout) in sdk/: the files its package builds from,
- * unchanged, and sdk/PIN.json saying which commit of https://github.com/sattleme/checkout-php
+ * unchanged, and sdk/PIN.json saying which commit of https://github.com/SwissBitcoinPay/checkout-php
  * they come from, with the SHA-256 of each.
  *
  * Commands:
@@ -38,7 +38,7 @@ if ( 'cli' !== PHP_SAPI ) {
  */
 final class Sdk_Pin {
 
-	public const REPOSITORY = 'https://github.com/sattleme/checkout-php';
+	public const REPOSITORY = 'https://github.com/SwissBitcoinPay/checkout-php';
 
 	public const PIN = 'PIN.json';
 

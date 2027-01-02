@@ -3,7 +3,7 @@
 A payment plugin for [WooCommerce](https://woocommerce.com): customers pay their orders in
 bitcoin, in Lightning or on-chain, and the bitcoin goes straight to the merchant's
 [sattle.me](https://sattle.me) wallet. It is built on the
-[sattle.me checkout SDK for PHP](https://github.com/sattleme/checkout-php) (`sattleme/checkout`),
+[sattle.me checkout SDK for PHP](https://github.com/SwissBitcoinPay/checkout-php) (`sattleme/checkout`),
 embedded in the plugin, which makes and checks the invoices: no sattle.me server, no API key of a
 third party, and the integration key can make invoices that pay the merchant, never spend the
 funds.
@@ -27,7 +27,7 @@ funds.
 1. At checkout (the Checkout block or the classic checkout), the customer chooses **Bitcoin** (or
    the name the merchant gives the method). As the order is placed, the plugin asks the SDK for
    its invoice: a Lightning invoice, a deposit address of the merchant's wallet, or both,
-   depending on the amount (see [the SDK](https://github.com/sattleme/checkout-php#on-chain-payments)).
+   depending on the amount (see [the SDK](https://github.com/SwissBitcoinPay/checkout-php#on-chain-payments)).
 2. The customer lands on the order's payment page, WooCommerce's own "order-pay" page, in the
    shop's theme and the customer's language: one QR code of the invoice (BIP-21 with
    `lightning=`, or `lightning:`), a button that opens their wallet with it, the Lightning invoice
@@ -473,7 +473,7 @@ bash tools/build.sh          # the ZIP: build/sattleme-for-woocommerce-<version>
   `bash tools/e2e/run.sh 7.2 11.3.0` on PHP's built-in web server, without Docker, and
   `bash tools/e2e/docker.sh <WordPress image@digest> 11.3.0` on WordPress's official Docker image.
 - **The pinned SDK.** The plugin embeds the SDK at one commit of
-  [checkout-php](https://github.com/sattleme/checkout-php): `sdk/` holds the files of its package
+  [checkout-php](https://github.com/SwissBitcoinPay/checkout-php): `sdk/` holds the files of its package
   at that commit (its `composer.json`, `LICENSE` and `src/`), unchanged, and `sdk/PIN.json` the
   repository, the commit, the version and each file's SHA-256. With them, two files of its
   repository that its package does not hold: the specification's vectors of prices
@@ -485,7 +485,7 @@ bash tools/build.sh          # the ZIP: build/sattleme-for-woocommerce-<version>
   clone of checkout-php:
 
   ```shell
-  git clone https://github.com/sattleme/checkout-php /path/to/checkout-php
+  git clone https://github.com/SwissBitcoinPay/checkout-php /path/to/checkout-php
   php tools/sdk.php import /path/to/checkout-php <commit>   # by default, the clone's HEAD
   ```
 
