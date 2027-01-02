@@ -149,13 +149,13 @@ Privacy suggests a text for your privacy policy.
 == Source code ==
 
 The plugin's source, with its tests and the tools that build its ZIP:
-https://github.com/sattleme/checkout-woocommerce. Its scripts and styles are plain files, without
+https://github.com/SwissBitcoinPay/checkout-woocommerce. Its scripts and styles are plain files, without
 a build step; its translations' .mo and .l10n.php files are compiled from the .po files beside
 them.
 
 The `vendor-prefixed/` folder holds its dependencies, at the versions the plugin's
 `composer.json` and `composer.lock` pin: the sattle.me checkout SDK for PHP
-(https://github.com/sattleme/checkout-php), and BaconQrCode (https://github.com/Bacon/BaconQrCode)
+(https://github.com/SwissBitcoinPay/checkout-php), and BaconQrCode (https://github.com/Bacon/BaconQrCode)
 with DASPRiD/Enum (https://github.com/DASPRiD/Enum) for the QR codes. `tools/build.sh` installs
 them with Composer from the lockfile, without the development tools, then Strauss 0.31.1
 (https://github.com/BrianHenryIE/strauss) prefixes their namespaces, so that another plugin's

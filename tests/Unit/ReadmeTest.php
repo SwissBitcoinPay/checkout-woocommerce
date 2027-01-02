@@ -68,8 +68,8 @@ final class ReadmeTest extends TestCase {
 	public function test_the_source_and_how_its_dependencies_are_built_are_linked(): void {
 		$source = self::section( self::read( 'readme.txt' ), '/^== Source code ==$/m', '/^== /m' );
 
-		self::assertStringContainsString( 'https://github.com/sattleme/checkout-woocommerce', $source );
-		self::assertStringContainsString( 'https://github.com/sattleme/checkout-php', $source );
+		self::assertStringContainsString( 'https://github.com/SwissBitcoinPay/checkout-woocommerce', $source );
+		self::assertStringContainsString( 'https://github.com/SwissBitcoinPay/checkout-php', $source );
 		self::assertStringContainsString( 'The `vendor-prefixed/` folder holds its dependencies', $source );
 		self::assertStringContainsString( '`tools/build.sh` installs them with Composer from the lockfile', $source );
 		self::assertStringContainsString( 'Strauss 0.31.1', $source );

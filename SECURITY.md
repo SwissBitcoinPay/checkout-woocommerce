@@ -21,9 +21,9 @@ against real merchants' funds or keys.
   with another order's payment, makes a second payable invoice for an order, shows a payment page
   or its status to someone without the order's key, leaks the integration key, or lets a customer
   make the server do more than the checks of their own payment.
-- A flaw of the SDK goes to [checkout-php](https://github.com/sattleme/checkout-php/security); a
+- A flaw of the SDK goes to [checkout-php](https://github.com/SwissBitcoinPay/checkout-php/security); a
   rule of the protocol itself to
-  [checkout-spec](https://github.com/sattleme/checkout-spec/security); a flaw of WooCommerce or
+  [checkout-spec](https://github.com/SwissBitcoinPay/checkout-spec/security); a flaw of WooCommerce or
   WordPress to their own security programs.
 
 We will acknowledge your report, keep you informed, and credit you when the fix is published,

@@ -27,7 +27,7 @@ make_pot() {
   wp i18n make-pot "$ROOT" "$1" --slug="$DOMAIN" --domain="$DOMAIN" \
     --exclude=build,languages,sdk,tests,tools,vendor,vendor-prefixed \
     --file-comment="Translations of sattle.me for WooCommerce. This file is distributed under the same license as the plugin (MIT)." \
-    --headers='{"Report-Msgid-Bugs-To":"https://github.com/sattleme/checkout-woocommerce/issues","Language-Team":"sattle.me <https://sattle.me>","POT-Creation-Date":""}' \
+    --headers='{"Report-Msgid-Bugs-To":"https://github.com/SwissBitcoinPay/checkout-woocommerce/issues","Language-Team":"sattle.me <https://sattle.me>","POT-Creation-Date":""}' \
     --no-location --skip-js --skip-audit >/dev/null
   php -r '
     $pot = (string) file_get_contents($argv[1]);

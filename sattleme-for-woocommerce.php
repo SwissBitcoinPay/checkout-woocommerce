@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: sattle.me for WooCommerce
- * Plugin URI: https://github.com/sattleme/checkout-woocommerce
+ * Plugin URI: https://github.com/SwissBitcoinPay/checkout-woocommerce
  * Description: Bitcoin payments, in Lightning or on-chain, paid straight to your sattle.me wallet.
  * Version: 1.0.0
  * Requires at least: 7.0

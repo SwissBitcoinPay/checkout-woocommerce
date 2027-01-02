@@ -202,10 +202,7 @@ abstract class TestCase extends \WP_UnitTestCase {
 	 * @param string $role The role.
 	 */
 	protected static function user( string $role ): int {
-		$id = self::factory()->user->create( array( 'role' => $role ) );
-		self::assertIsInt( $id );
-
-		return $id;
+		return self::factory()->user->create( array( 'role' => $role ) );
 	}
 
 	/**

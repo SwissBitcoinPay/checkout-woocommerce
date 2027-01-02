@@ -54,7 +54,7 @@ final class SdkPinTest extends TestCase {
 	public function test_the_pin_names_the_sdk_s_repository_and_version(): void {
 		$pin = self::pin( self::sdk() );
 
-		self::assertSame( 'https://github.com/sattleme/checkout-php', $pin['repository'] );
+		self::assertSame( 'https://github.com/SwissBitcoinPay/checkout-php', $pin['repository'] );
 		self::assertMatchesRegularExpression( '/^[0-9a-f]{40}$/D', $pin['commit'] );
 		self::assertSame( self::client_version( self::sdk() ), $pin['version'], 'the version the SDK declares' );
 		self::assertArrayHasKey( 'composer.json', $pin['files'] );
@@ -203,7 +203,7 @@ final class SdkPinTest extends TestCase {
 
 		$problems = Sdk_Pin::problems( $copy );
 
-		self::assertContains( 'PIN.json: repository is not https://github.com/sattleme/checkout-php', $problems );
+		self::assertContains( 'PIN.json: repository is not https://github.com/SwissBitcoinPay/checkout-php', $problems );
 		self::assertContains( 'PIN.json: commit is not a commit', $problems );
 	}
 

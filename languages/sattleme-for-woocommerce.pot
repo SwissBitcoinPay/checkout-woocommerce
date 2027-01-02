@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: sattle.me for WooCommerce 1.0.0\n"
-"Report-Msgid-Bugs-To: https://github.com/sattleme/checkout-woocommerce/issues\n"
+"Report-Msgid-Bugs-To: https://github.com/SwissBitcoinPay/checkout-woocommerce/issues\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: sattle.me <https://sattle.me>\n"
 "MIME-Version: 1.0\n"
@@ -18,7 +18,7 @@ msgid "sattle.me for WooCommerce"
 msgstr ""
 
 #. Plugin URI of the plugin
-msgid "https://github.com/sattleme/checkout-woocommerce"
+msgid "https://github.com/SwissBitcoinPay/checkout-woocommerce"
 msgstr ""
 
 #. Description of the plugin
